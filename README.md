@@ -63,12 +63,3 @@
     <img src="https://streak-stats.demolab.com?user=EmberLuo&background=FFFFFF&hide_border=true&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A" alt="GitHub streak" />
   </picture>
 </p>
-
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=EmberLuo&bg_color=0d1117&color=8b949e&line=58a6ff&point=58a6ff&area_color=58a6ff&title_color=c9d1d9&hide_border=true&area=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=EmberLuo&bg_color=ffffff&color=57606a&line=0969da&point=0969da&area_color=0969da&title_color=24292f&hide_border=true&area=true" alt="GitHub activity graph" />
-  </picture>
-</p>
